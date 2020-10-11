@@ -1,1 +1,1 @@
-Welcome to the NPrismy wiki!
+NPrismy is lightweight ORM framework for ASP.NET Core Applications.
