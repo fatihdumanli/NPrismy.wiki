@@ -1,1 +1,0 @@
-NPrismy is lightweight ORM framework for ASP.NET Core Applications.
